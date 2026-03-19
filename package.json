@@ -1,0 +1,12 @@
+{
+  "name": "sp-xp",
+  "version": "1.0.0",
+  "description": "XP system for Super Productivity",
+  "type": "module",
+  "scripts": {
+    "xp": "node scripts/calc-xp.mjs",
+    "xp:csv": "node scripts/calc-xp.mjs --csv out/completed-tasks.csv --daily-csv out/daily-summary.csv --json out/report.json",
+    "watch": "node scripts/watch-xp.mjs",
+    "test": "echo \"No tests yet\""
+  }
+}

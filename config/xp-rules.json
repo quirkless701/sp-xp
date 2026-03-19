@@ -1,0 +1,22 @@
+[
+  {
+    "key": "god of war",
+    "xp": 40,
+    "patterns": ["god of war", "god-of-war", "godofwar", "gow"]
+  },
+  {
+    "key": "pain in the ass",
+    "xp": 30,
+    "patterns": ["pain in the ass", "pain-in-the-ass", "pain"]
+  },
+  {
+    "key": "doables",
+    "xp": 20,
+    "patterns": ["doables", "doable"]
+  },
+  {
+    "key": "peanuts",
+    "xp": 10,
+    "patterns": ["peanuts", "peanut"]
+  }
+]

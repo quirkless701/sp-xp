@@ -1,0 +1,32 @@
+[
+  {
+    "id": "coffee",
+    "name": "Coffee treat",
+    "cost": 5,
+    "description": "A small reward after a good session."
+  },
+  {
+    "id": "snack",
+    "name": "Snack break",
+    "cost": 10,
+    "description": "A guilt-free snack reward."
+  },
+  {
+    "id": "gaming",
+    "name": "1 hour gaming",
+    "cost": 20,
+    "description": "A proper reward for solid work."
+  },
+  {
+    "id": "movie",
+    "name": "Movie night",
+    "cost": 30,
+    "description": "Watch one movie without guilt."
+  },
+  {
+    "id": "rest",
+    "name": "Half-day rest",
+    "cost": 50,
+    "description": "A bigger reward for a bigger grind."
+  }
+]
